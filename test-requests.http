@@ -1,0 +1,14 @@
+### Test endpoint
+GET http://localhost:8080/test
+
+### Get request ID (refresh multiple times to see different IDs)
+GET http://localhost:8080/request-id
+
+### Get detailed request info
+GET http://localhost:8080/request-info
+
+### Demonstrate proxy behavior
+GET http://localhost:8080/proxy-demo
+
+### Multiple calls within same request
+GET http://localhost:8080/multiple-calls
